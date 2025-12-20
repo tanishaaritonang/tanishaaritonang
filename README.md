@@ -1,16 +1,36 @@
-## Hi there 👋
+# Tanisha Natalia Aritonang
+Full-Stack Engineer | AI & DevOps Enthusiast
 
-<!--
-**tanishaaritonang/tanishaaritonang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Computer Engineering student at Institut Teknologi Del with strong interest in
+backend systems, AI integration, and cloud-native applications.
+Experienced in building scalable web apps, fine-tuning LLMs, and automating deployments.
 
-Here are some ideas to get you started:
+## Tech Stack
+- Backend: Python, Flask, FastAPI, Golang
+- Frontend: Next.js, JavaScript
+- Database: PostgreSQL, MySQL, Supabase
+- AI: Hugging Face, LangChain, LoRA, OpenAI API
+- DevOps: Docker, Kubernetes, Terraform, GitHub Actions, ArgoCD
+- Tools: Git, GitHub, Linux, Weights & Biases
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+### AI-Supported Adaptive Learning System (2025)
+- Backend & AI integration for adaptive learning platform
+- Fine-tuned LLaMA 3.1 8B using LoRA & SFT
+- REST API, PostgreSQL, Dockerized deployment
+
+### End-to-End DevOps & GitOps Project (2025)
+- GitOps-based Kubernetes deployment using ArgoCD
+- Infrastructure as Code with Terraform
+- Automated CI/CD and self-healing workloads
+
+## Achievements
+- Microsoft Certified: Azure AI Fundamentals (2025)
+- AWS Cloud Practitioner Essentials (2025)
+- PILMAPRES 2025 – Kemendikbudristek
+
+## Connect
+- LinkedIn: https://linkedin.com/in/tanisha-natalia-aritonang-99763a26a/
+- Portfolio: https://portotanisha.vercel.app/
+- Email: tanishaartng@gmail.com
